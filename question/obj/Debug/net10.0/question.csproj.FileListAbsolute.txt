@@ -1,0 +1,14 @@
+C:\Users\NEW USER\BasicCalculator\question\bin\Debug\net10.0\question.exe
+C:\Users\NEW USER\BasicCalculator\question\bin\Debug\net10.0\question.deps.json
+C:\Users\NEW USER\BasicCalculator\question\bin\Debug\net10.0\question.runtimeconfig.json
+C:\Users\NEW USER\BasicCalculator\question\bin\Debug\net10.0\question.dll
+C:\Users\NEW USER\BasicCalculator\question\bin\Debug\net10.0\question.pdb
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.AssemblyInfoInputs.cache
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.AssemblyInfo.cs
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.csproj.CoreCompileInputs.cache
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.dll
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\refint\question.dll
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.pdb
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\question.genruntimeconfig.cache
+C:\Users\NEW USER\BasicCalculator\question\obj\Debug\net10.0\ref\question.dll
